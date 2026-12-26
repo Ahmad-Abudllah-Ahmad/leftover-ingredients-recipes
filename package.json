@@ -4,9 +4,9 @@
   "description": "Smart leftover food recipe recommendation website",
   "main": "index.html",
   "scripts": {
-    "start": "python -m http.server 8000",
-    "dev": "python -m http.server 8000",
-    "build": "node build.js",
+    "start": "node initiate && python -m http.server 8000",
+    "dev": "node initiate && python -m http.server 8000",
+    "build": "node initiate && node build.js",
     "deploy": "echo 'Ready for deployment'"
   },
   "keywords": [
